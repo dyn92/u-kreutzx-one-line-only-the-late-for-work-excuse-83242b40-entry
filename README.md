@@ -1,7 +1,8 @@
 # One Line Only: The Late-for-Work Excuse Contest
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
-[![Prize $2](https://img.shields.io/badge/prize-%242-green)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![make.fun · u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/dyn92/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/dyn92/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40-entry/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
 Entry for the [make.fun bounty "One Line Only: The Late-for-Work Excuse Contest"](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40) — prize $2 (1st place only), deadline 7 December 2026, 21:45 WIB.
 
@@ -11,7 +12,7 @@ Entry for the [make.fun bounty "One Line Only: The Late-for-Work Excuse Contest"
 exactly one line — the funniest excuse for being late to work — to
 `/output/entry.txt`:
 
-> Sorry I'm late — the lift broke down and I had to climb nine floors behind a man carrying a trombone.
+> Sorry I'm late — I got stuck behind a funeral procession for a goldfish and it felt rude to overtake.
 
 ## Run
 
